@@ -1,0 +1,336 @@
+/* Global Styles */
+html, body {
+    height: 100%; /* Full height for body */
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #fcf2ee; /* Light background */
+    color: #601a1a; /* Text color */
+    font-size: 14px; /* Smaller font */
+    display: flex; /* Enable flexbox */
+    flex-direction: column; /* Stack children vertically */
+    display: flex;
+}
+
+/* Container */
+.container {
+    width: 85%; /* Reduced width for smaller content */
+    margin: 0 auto;
+    flex: 1; /* Allow this container to grow */
+}
+
+/* Header */
+header {
+    background-color: #110f03; /* Dark cream */
+    padding: 10px 0; /* Smaller padding */
+    border-bottom: 1px solid #a3a3a3; /* Accent border */
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    position: fixed;
+    top: 48px; /* Reduced top space */
+    left: 0px; /* Reduced right space */
+}
+
+.logo img {
+    width: 160px;
+    display: flex; /* Smaller logo */
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 15px; /* Smaller gap between nav items */
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fefbec; /* Light text on dark background */
+    font-weight: bold;
+}
+nav ul button{
+    text-decoration: none;
+    color: #fefbec; /* Light text on dark background */
+    font-weight: bold;
+    background-color: #110f03;
+    border: none;
+    background-color: #110f03;
+    color: #fefbec;
+    border-radius: 5px;
+    cursor: pointer;
+}
+header .container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* Banner Section */
+.main-banner {
+    background-color: #fefbec; /* Light cream */
+    height: 350px; /* Reduced height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px; /* Smaller padding */
+}
+
+.banner-content h1 {
+    font-size: 2rem; /* Smaller heading */
+    color: #601a1a;
+}
+
+.banner-content p {
+    font-size: 1rem; /* Smaller paragraph */
+    margin: 15px 0;
+}
+
+.cta-button {
+background-color: #601a1a;
+color: #fefbec;
+padding: 8px 15px;
+text-decoration: none;
+border-radius: 5px;
+
+}
+.cta-button :hover::before
+{
+    bottom: 0;
+    height: 50%;
+    width: 80%;
+    border-radius: 30px;
+    transition-delay: 0.5s;
+}
+.cta-button ::after
+{
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -5px;
+    width: 30px;
+    height: 10px;
+    background: #f00;
+    border-radius: 10px;
+    transition: 0.5s;
+    transition-delay: 0s;
+}
+.cta-button :hover::after
+{
+    top: 0;
+    height: 50%;
+    width: 80%;
+    border-radius: 30px;
+    transition-delay: 0.5s;
+}
+.cta-button
+{
+    background: rgba(60, 45, 45, 0.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(60, 44, 44, 0.1);
+    border-radius: 30px;
+    color: black;
+    z-index: 1;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-decoration: none;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.cta-button :nth-child(1)::before,
+.cta-button :nth-child(1)::after
+{
+    background: rgb(43, 37, 37);
+    box-shadow: 0 0 5px rgb(52, 37, 37),
+    0 0 15px rgb(133, 97, 97),
+    0 0 30px rgb(41, 28, 28),
+    0 0 60px rgb(116, 99, 99);
+}
+
+
+/* Services Section */
+.services {
+    padding: 40px 0; /* Reduced padding */
+    background-color: #fcf2ee;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px; /* Smaller grid gap */
+}
+
+.service-item {
+    text-align: center;
+    padding: 15px; /* Smaller padding */
+    border: 1px solid #a3a3a3;
+    border-radius: 10px;
+    background-color: #fefbec; /* Light background */
+}
+
+.service-item img {
+    width: 80px; /* Smaller service icons */
+}
+
+.service-item h3 {
+    margin-top: 15px;
+    font-size: 1.1rem; /* Smaller heading */
+}
+
+/* Footer */
+footer {
+    background-color: #110f03;
+    color: #fefbec;
+    text-align: center;
+    padding: 10px 0; /* Reduced padding */
+    font-size: 0.6rem; /* Smaller font in footer */
+    position: bottom;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    display: flex;
+}
+
+/* General Styling for Tables and Cards */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: #601a1a;
+}
+
+table, th, td {
+    border: 1px solid #a3a3a3;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #fefbec;
+    color: #601a1a;
+}
+
+td {
+    background-color: #fcf2ee;
+}
+
+/* Responsive Design for Smaller Devices */
+@media screen and (max-width: 768px) {
+    .service-grid {
+        grid-template-columns: 1fr; /* Stacks services vertically */
+    }
+
+    .cta-button {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.05);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 30px;
+        color: #fff;
+        z-index: 1;
+        font-weight: 400;
+        letter-spacing: 1px;
+        text-decoration: none;
+        overflow: hidden;
+        transition: 0.5s;
+    }
+
+    header {
+        padding: 8px 0;
+    }
+
+    .banner-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .banner-content p {
+        font-size: 0.9rem;
+    }
+
+}
+
+/* Transactions Section */
+.transactions {
+    padding: 40px 0;
+    background-color: #fcf2ee;
+    text-align: center;
+}
+
+.transactions form {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.transactions select {
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #a3a3a3;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.transactions .cta-button {
+    background-color: #601a1a;
+    color: #fefbec;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.transactions .cta-button:hover {
+    background-color: #3e1212;
+}
+
+/* Transaction Form Styling */
+.transactions form {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    text-align: left;
+}
+
+.transactions label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.transactions input[type="number"],
+.transactions input[type="text"],
+.transactions select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #a3a3a3;
+    border-radius: 5px;
+}
+
+.transactions .cta-button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #601a1a;
+    color: #fefbec;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
